@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# PyCharm settings
+.idea/
+
+# Virtual environment
+.venv/
+
+# Test files
+test.txt
+test_storage/
+downloaded_*.txt
+
+# Storage folder (don't share uploaded files)
+storage/
